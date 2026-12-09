@@ -1,0 +1,13 @@
+{
+  "name": "apprentissage-javascript-atelier",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Six applications pédagogiques originales en JavaScript, créées avec assistance IA.",
+  "scripts": {
+    "test": "node --test",
+    "start": "node server.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
